@@ -237,7 +237,7 @@ body.menu-open {
 }
 
 .nav-links a {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Spectral', serif;
   font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.03em;
@@ -292,7 +292,7 @@ body.menu-open {
 
 /* CTA */
 .nav-cta {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Spectral', serif;
   font-size: 15px;
   font-weight: 400;
   letter-spacing: 0.04em;
