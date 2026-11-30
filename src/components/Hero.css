@@ -146,6 +146,7 @@
 }
 
 .hero__brands-label {
+  font-family: 'Montserrat', serif;
   display: block;
   text-align: center;
   font-size: 0.65rem;
@@ -157,6 +158,7 @@
 }
 
 .hero__brands-track {
+  font-family: 'Montserrat', serif;
   display: flex;
   align-items: center;
   gap: 56px;
