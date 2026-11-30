@@ -27,7 +27,7 @@
 }
 
 .about__label {
-  font-family:'Cormorant Garamond', serif;
+  font-family: 'Spectral', serif;
   display: block;
   font-size: 0.72rem;
   font-weight: 500;
@@ -48,6 +48,7 @@
 }
 
 .about__title span {
+  font-family: 'DM Serif Display', serif;
   display: block;
   color: #6b5e4e;
 }
@@ -82,7 +83,7 @@
 }
 
 .about__stat-number {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Spectral', serif;
   font-size: 1.5rem;
   font-weight: 400;
   letter-spacing: -0.02em;
@@ -90,7 +91,7 @@
 }
 
 .about__stat-label {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Spectral', serif;
   font-size: 0.7rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -99,7 +100,7 @@
 
 /* Link */
 .about__link {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Spectral', serif;
   display: inline-flex;
   align-items: center;
   gap: 12px;
