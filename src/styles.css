@@ -237,6 +237,7 @@ body.menu-open {
 }
 
 .nav-links a {
+  font-family: 'Cormorant Garamond', serif;
   font-size: 15px;
   font-weight: 400;
   letter-spacing: 0.03em;
