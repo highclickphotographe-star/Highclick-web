@@ -55,6 +55,7 @@
 }
 
 .footer__tagline {
+  font-family: 'Spectral', serif;
   font-size: 0.95rem;
   font-weight: 300;
   line-height: 1.5;
@@ -64,6 +65,7 @@
 
 /* Columns */
 .footer__heading {
+  font-family: 'Spectral', serif;
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -83,6 +85,7 @@
 
 .footer__col a,
 .footer__col li {
+  font-family: 'Spectral', serif;
   font-size: 0.92rem;
   color: rgba(28, 23, 18, 0.7);
   text-decoration: none;
@@ -133,6 +136,7 @@
   }
 
   .footer__bottom {
+    font-family: 'Spectral', serif;
     flex-direction: column;
     text-align: center;
     gap: 8px;
