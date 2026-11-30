@@ -16,7 +16,7 @@
 }
 
 .portfolio__title {
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: clamp(1.9rem, 3.5vw, 2.6rem);
   font-weight: 300;
   letter-spacing: -0.025em;
@@ -109,7 +109,7 @@
 }
 
 .portfolio__name {
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: 1rem;
   font-weight: 400;
   color: #15120f;
@@ -118,6 +118,7 @@
 }
 
 .portfolio__category {
+  font-family: 'Spectral', serif;
   font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: rgba(28, 23, 18, 0.5);
