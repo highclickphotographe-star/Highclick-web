@@ -5,7 +5,7 @@
 .footer {
   background: #faf6ee;
   color: #15120f;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: 'Spectral', serif;
   padding: clamp(56px, 7vw, 80px) 0 0;
   border-top: 1px solid rgba(21, 18, 15, 0.06);
 }
