@@ -11,7 +11,7 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: 'Spectral', serif;
   color: #f6f0e4;
 }
 
@@ -59,7 +59,7 @@
 }
 
 .contact-cta__title {
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: clamp(2rem, 4.5vw, 3.2rem);
   font-weight: 300;
   line-height: 1.15;
@@ -91,7 +91,7 @@
   padding: 14px 28px;
   background: #b9975b;
   color: #15120f;
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: 0.04em;
@@ -173,7 +173,7 @@
   cursor: pointer;
   margin-bottom: 32px;
   padding: 0;
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   transition: color 0.25s ease;
 }
 
@@ -192,7 +192,7 @@
 }
 
 .contact-form-page__title {
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 300;
   letter-spacing: -0.025em;
@@ -240,7 +240,7 @@
   border: 1px solid rgba(21, 18, 15, 0.12);
   border-radius: 4px;
   background: #fff;
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: 0.95rem;
   color: #15120f;
   transition: border-color 0.3s ease;
@@ -272,7 +272,7 @@
   padding: 15px 32px;
   background: #15120f;
   color: #f6f0e4;
-  font-family: "Larsseit", sans-serif;
+  font-family: 'Spectral', serif;
   font-size: 0.9rem;
   letter-spacing: 0.04em;
   border: none;
