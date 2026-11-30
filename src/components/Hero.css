@@ -71,7 +71,7 @@
 }
 
 .hero__eyebrow {
-  font-family: 'Montserrant', serif;
+  font-family: 'Spectral', serif;
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.28em;
@@ -92,7 +92,7 @@
 }
 
 .hero__subtitle {
-  font-family: 'Montserrat', serif;
+  font-family: 'Spectral', serif;
   font-size: clamp(0.7rem, 1.3vw, 0.85rem);
   font-weight: 400;
   letter-spacing: 0.32em;
@@ -146,7 +146,7 @@
 }
 
 .hero__brands-label {
-  font-family: 'Montserrat', serif;
+  font-family: 'Spectral', serif;
   display: block;
   text-align: center;
   font-size: 0.65rem;
@@ -193,6 +193,7 @@
 }
 
 .hero__brands-fallback {
+  font-family: 'Spectral', serif;
   display: none;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
