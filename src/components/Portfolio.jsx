@@ -14,7 +14,7 @@ const works = [
     id: 2,
     title: "Brindha & Kailash",
     category: "Wedding Film",
-    poster: "media/films/brindha-kailash-poster-v.jpg",
+    poster: "https://res.cloudinary.com/imagestudio/image/upload/v1796106140/brindha-kailash-thumb.jpg",
     video: "media/films/brindha-kailash.mp4",
     type: "video",
   },
