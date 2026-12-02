@@ -30,7 +30,7 @@ const works = [
     id: 4,
     title: "Pooja",
     category: "Reel",
-    poster: "media/films/reel-pooja-poster-v.jpg",
+    poster: "https://res.cloudinary.com/rivla2yw/image/upload/v1796212277/Mossy_Tree_Portrait_in_a_Saree_baz7js.png",
     video: "media/films/reel-pooja.mp4",
     type: "video",
   },
