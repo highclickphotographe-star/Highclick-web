@@ -26,7 +26,7 @@ const slides = [
 
 const brands = [
   { name: "LAKME ACADEMY ADYAR", logo: "media/brands/brand-1.png" },
-  { name: "PATHWAY ", logo: "media/brands/brand-2.png" },
+  { name: "PATHWAY", logo: "media/brands/brand-2.png" },
   { name: "STAR HEALTH INSURANCE", logo: "media/brands/brand-3.png" },
   { name: "LAKME ACADEMY T.NAGAR", logo: "media/brands/brand-4.png" },
   // { name: "Brand 5", logo: "media/brands/brand-5.png" },
@@ -60,7 +60,9 @@ export default function Hero() {
     });
   }, [current]);
 
-  const brandItems = [...brands, ...brands];
+  // Text-only seamless loop: one half = brands x4, rendered twice (track moves -50%)
+  const half = [...brands, ...brands, ...brands, ...brands];
+  const brandItems = [...half, ...half];
 
   return (
     <header className="hero" id="home">
@@ -112,15 +114,6 @@ export default function Hero() {
         <div className="hero__brands-track">
           {brandItems.map((brand, i) => (
             <div className="hero__brands-item" key={`${brand.name}-${i}`}>
-              <img
-                src={brand.logo}
-                alt={brand.name}
-                loading="lazy"
-                onError={(e) => {
-                  e.target.style.display = "none";
-                  e.target.nextSibling.style.display = "block";
-                }}
-              />
               <span className="hero__brands-fallback">{brand.name}</span>
             </div>
           ))}

@@ -10,6 +10,8 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
   --gold: #b9975b;
+  --font-serif: "Larsseit", "Hanken Grotesk", sans-serif;
+  --font-sans: "Larsseit", sans-serif
 }
 
 *,
@@ -52,7 +54,7 @@ body {
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
-  font-family: "Larsseit", "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -164,7 +166,7 @@ body.menu-open {
   height: var(--nav-h);
   display: flex;
   align-items: center;
-  font-family: "Larsseit", "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: var(--font-sans);
   transition:
     background-color 0.45s var(--ease-soft),
     height 0.45s var(--ease-out),
@@ -237,7 +239,7 @@ body.menu-open {
 }
 
 .nav-links a {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.03em;
@@ -292,7 +294,7 @@ body.menu-open {
 
 /* CTA */
 .nav-cta {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   font-size: 15px;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -357,9 +359,11 @@ body.menu-open .nav .hamburger span {
 .hamburger span:nth-child(1) {
   top: 0;
 }
+
 .hamburger span:nth-child(2) {
   top: 8px;
 }
+
 .hamburger span:nth-child(3) {
   top: 16px;
 }
@@ -367,9 +371,11 @@ body.menu-open .nav .hamburger span {
 body.menu-open .hamburger span:nth-child(1) {
   transform: translateY(8px) rotate(45deg);
 }
+
 body.menu-open .hamburger span:nth-child(2) {
   opacity: 0;
 }
+
 body.menu-open .hamburger span:nth-child(3) {
   transform: translateY(-8px) rotate(-45deg);
 }
@@ -381,6 +387,7 @@ body.menu-open .hamburger span:nth-child(3) {
 }
 
 @media (max-width: 980px) {
+
   .nav-links-left,
   .nav-links-right {
     display: none;
@@ -442,7 +449,7 @@ body.menu-open .hamburger span:nth-child(3) {
   transition:
     transform 0.6s var(--ease-out),
     visibility 0s linear 0.6s;
-  font-family: "Larsseit", sans-serif;
+  font-family: var(--font-sans);
   overflow-y: auto;
 }
 

@@ -6,7 +6,7 @@
   padding: var(--section-y) 0;
   background: #faf6ee;
   color: #15120f;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: var(--font-sans);
 }
 
 /* Header */
@@ -17,7 +17,7 @@
 }
 
 .testimonials__label {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   display: block;
   font-size: 0.72rem;
   font-weight: 500;
@@ -28,7 +28,7 @@
 }
 
 .testimonials__title {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.5vw, 2.6rem);
   font-weight: 300;
   letter-spacing: -0.025em;
@@ -83,7 +83,7 @@
 }
 
 .testimonials__quote {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   font-size: 1.02rem;
   font-weight: 300;
   line-height: 1.7;
@@ -94,14 +94,14 @@
 }
 
 .testimonials__author {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   display: flex;
   flex-direction: column;
   gap: 3px;
 }
 
 .testimonials__author strong {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   font-size: 0.92rem;
   font-weight: 500;
   color: #15120f;

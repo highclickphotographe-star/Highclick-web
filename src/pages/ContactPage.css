@@ -6,7 +6,7 @@
   min-height: 100vh;
   background: #faf6ee;
   color: #15120f;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: var(--font-sans);
   padding: 100px 20px 80px;
 }
 
@@ -39,7 +39,7 @@
 }
 
 .contact-page__title {
-  font-family: "Larsseit", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 300;
   letter-spacing: -0.025em;
@@ -86,7 +86,7 @@
   border: 1px solid rgba(21, 18, 15, 0.12);
   border-radius: 4px;
   background: #fff;
-  font-family: "Larsseit", sans-serif;
+  font-family: var(--font-sans);
   font-size: 0.95rem;
   color: #15120f;
   transition: border-color 0.3s ease;
@@ -118,7 +118,7 @@
   padding: 15px 32px;
   background: #15120f;
   color: #f6f0e4;
-  font-family: "Larsseit", sans-serif;
+  font-family: var(--font-sans);
   font-size: 0.9rem;
   letter-spacing: 0.04em;
   border: none;

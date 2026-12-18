@@ -6,7 +6,19 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // handle form later
+    const data = new FormData(e.target);
+    const text =
+      "Hello High Click Studio, I'd like to enquire.\n\n" +
+      `Name: ${data.get("name") || ""}\n` +
+      `Email: ${data.get("email") || ""}\n` +
+      `Phone: ${data.get("phone") || ""}\n` +
+      `Enquiry: ${data.get("enquiry") || ""}\n` +
+      `Message: ${data.get("message") || ""}`;
+    window.open(
+      `https://wa.me/919514284820?text=${encodeURIComponent(text)}`,
+      "_blank",
+      "noopener,noreferrer",
+    );
   };
 
   return (
@@ -123,7 +135,7 @@ export default function Contact() {
               </div>
 
               <button type="submit" className="contact-form-page__submit">
-                Send Message
+                Send via WhatsApp
               </button>
             </form>
           </div>

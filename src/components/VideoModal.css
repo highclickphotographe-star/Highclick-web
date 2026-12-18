@@ -56,5 +56,5 @@
   font-size: 0.9rem;
   color: rgba(246, 240, 228, 0.7);
   text-align: center;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: var(--font-sans);
 }

@@ -4,7 +4,19 @@ import "./ContactPage.css";
 export default function ContactPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Add form handling later
+    const data = new FormData(e.target);
+    const text =
+      "Hello High Click Studio, I'd like to enquire.\n\n" +
+      `Name: ${data.get("name") || ""}\n` +
+      `Email: ${data.get("email") || ""}\n` +
+      `Phone: ${data.get("phone") || ""}\n` +
+      `Enquiry: ${data.get("enquiry") || ""}\n` +
+      `Message: ${data.get("message") || ""}`;
+    window.open(
+      `https://wa.me/919514284820?text=${encodeURIComponent(text)}`,
+      "_blank",
+      "noopener,noreferrer",
+    );
   };
 
   return (
@@ -80,7 +92,7 @@ export default function ContactPage() {
           </div>
 
           <button type="submit" className="contact-page__submit">
-            Send Message
+            Send via WhatsApp
           </button>
         </form>
       </div>

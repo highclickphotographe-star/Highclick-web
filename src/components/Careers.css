@@ -6,7 +6,7 @@
   min-height: 100vh;
   background: #faf6ee;
   color: #15120f;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: var(--font-sans);
   padding: 72px 24px 100px;
   overflow-y: auto;
 }
@@ -48,7 +48,7 @@
 }
 
 .careers__title {
-  font-family: "Larsseit", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(2.2rem, 5vw, 3rem);
   font-weight: 300;
   letter-spacing: -0.03em;

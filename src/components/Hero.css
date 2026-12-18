@@ -9,11 +9,11 @@
   max-height: 100dvh;
   min-height: 560px;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   overflow: hidden;
   background: #0c0a08;
   color: #f6f0e4;
-  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-family: var(--font-sans);
 }
 
 /* Media / videos */
@@ -44,19 +44,15 @@
   inset: 0;
   z-index: 2;
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(10, 8, 6, 0.72) 0%,
       rgba(10, 8, 6, 0.38) 45%,
-      rgba(10, 8, 6, 0.2) 100%
-    ),
-    linear-gradient(
-      180deg,
+      rgba(10, 8, 6, 0.2) 100%),
+    linear-gradient(180deg,
       rgba(10, 8, 6, 0.4) 0%,
       transparent 28%,
       transparent 55%,
-      rgba(10, 8, 6, 0.85) 100%
-    );
+      rgba(10, 8, 6, 0.85) 100%);
 }
 
 /* Content — left */
@@ -66,13 +62,13 @@
   text-align: left;
   padding: 0 clamp(24px, 5vw, 48px);
   max-width: 720px;
-  margin-bottom: 80px;
+  margin-bottom: 120px;
   animation: heroFadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
 }
 
 .hero__eyebrow {
-  font-family: 'Spectral', serif;
-  font-size: 0.72rem;
+  font-family: var(--font-serif);
+  font-size: 0.69rem;
   font-weight: 500;
   letter-spacing: 0.28em;
   text-transform: uppercase;
@@ -81,8 +77,8 @@
 }
 
 .hero__title {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2.8rem, 6.5vw, 5.2rem);
+  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
+  font-size: clamp(2.3rem, 5.5vw, 4.2rem);
   font-weight: 300;
   line-height: 1.08;
   letter-spacing: -0.03em;
@@ -92,8 +88,8 @@
 }
 
 .hero__subtitle {
-  font-family: 'Spectral', serif;
-  font-size: clamp(0.7rem, 1.3vw, 0.85rem);
+  font-family: var(--font-serif);
+  font-size: clamp(0.69rem, 1.1vw, 0.82rem);
   font-weight: 400;
   letter-spacing: 0.32em;
   text-transform: uppercase;
@@ -137,16 +133,14 @@
   bottom: 0;
   z-index: 4;
   padding: 20px 0 28px;
-  background: linear-gradient(
-    to top,
-    rgba(10, 8, 6, 0.75) 0%,
-    transparent 100%
-  );
+  background: linear-gradient(to top,
+      rgba(10, 8, 6, 0.75) 0%,
+      transparent 100%);
   overflow: hidden;
 }
 
 .hero__brands-label {
-  font-family: 'Spectral', serif;
+  font-family: var(--font-serif);
   display: block;
   text-align: center;
   font-size: 0.65rem;
@@ -158,12 +152,12 @@
 }
 
 .hero__brands-track {
-  font-family: 'Montserrat', serif;
+  font-family: "Larsseit", "Hanken Grotesk", sans-serif;
   display: flex;
   align-items: center;
-  gap: 56px;
+  gap: 0;
   width: max-content;
-  animation: brandsScroll 28s linear infinite;
+  animation: brandsScroll 40s linear infinite;
 }
 
 .hero__brands-track:hover {
@@ -176,7 +170,7 @@
   align-items: center;
   justify-content: center;
   height: 36px;
-  min-width: 100px;
+  padding-right: 56px;
 }
 
 .hero__brands-item img {
@@ -193,8 +187,8 @@
 }
 
 .hero__brands-fallback {
-  font-family: 'Spectral', serif;
-  display: none;
+  font-family: var(--font-serif);
+  display: block;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -206,6 +200,7 @@
   from {
     transform: translateX(0);
   }
+
   to {
     transform: translateX(-50%);
   }
@@ -216,6 +211,7 @@
     opacity: 0;
     transform: translateY(28px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -237,9 +233,12 @@
     right: 16px;
   }
 
+  .hero__brands-item {
+    padding-right: 40px;
+  }
+
   .hero__brands-track {
-    gap: 40px;
-    animation-duration: 22s;
+    animation-duration: 32s;
   }
 }
 
